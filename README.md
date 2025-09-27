@@ -1,0 +1,1 @@
+# Solidity-Basit-NFT-Kontrat-
